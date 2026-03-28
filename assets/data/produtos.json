@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nome": "Camisa do PSG original",
+    "slug": "Camisa-do-PSG-original",
+    "imagem": "assets/images/psg.jpg",
+    "descricao": "Camisa oficial do PSG, confeccionada com tecido leve e respirável, ideal para conforto no dia a dia ou durante a prática esportiva. Design moderno com cores marcantes e acabamento de alta qualidade, perfeita para torcedores apaixonados pelo clube.",
+    "preco": 380,
+    "keywords": ["", "", ""]
+  },
+  {
+    "id": 2,
+    "nome": "Camisa do Real Madrid Home 23/24",
+    "slug": "Camisa-do-Real-Madrid-Home-23/24",
+    "imagem": "assets/images/real madrid.jpeg",
+    "descricao": "Modelo Home 23/24 do Real Madrid, com visual clássico e elegante. Produzida com material tecnológico que ajuda na ventilação e no conforto. Ideal para quem quer representar o time com estilo dentro e fora de campo.",
+    "preco": 194,
+    "keywords": ["", "", ""]
+  },
+  {
+    "id": 3,
+    "nome": "Conjunto Agasalho de Treino Juventus",
+    "slug": "Conjunto-Agasalho-de-Treino-Juventus",
+    "imagem": "assets/images/conjunto juventus.jpg",
+    "descricao": "Conjunto de treino da Juventus, 21/22 Preto e cinza - Masculino composto por blusa e calça, ideal para atividades físicas ou uso casual. Tecido confortável, com ótimo caimento e design esportivo que une praticidade e estilo.",
+    "preco": 379.90,
+    "keywords": ["", "", ""]
+  },
+  {
+    "id": 4,
+    "nome": "Agasalho moletom tricolor Paulista",
+    "slug": "Agasalho-moletom-tricolor-Paulista",
+    "imagem": "assets/images/são paulo.jfif",
+    "descricao": "Moletom tricolor inspirado no São Paulo, perfeito para dias frios. Possui interior macio, proporcionando conforto térmico, além de um visual moderno para torcedores que querem estilo e proteção.",
+    "preco": 160,
+    "keywords": ["", "", ""]
+  }, 
+  {
+    "id": 5,
+    "nome": "Bermuda Flamengo",
+    "slug": "Bermuda-Flamengo",
+    "imagem": "assets/images/bermuda flamengo.jpg",
+    "descricao": "Bermuda do Flamengo leve e confortável, ideal para treinos, lazer ou uso diário. Possui tecido respirável e ajuste confortável, perfeita para quem busca praticidade sem abrir mão do estilo.",
+    "preco": 89.90,
+    "keywords": ["", "", ""]
+  }, 
+  {
+    "id": 6,
+    "nome": "Baby Look Feminina do Inter De Miami",
+    "slug": "Baby-Look-Feminina-do-Inter-De-Miami",
+    "imagem": "assets/images/blusa feminina.jfif",
+    "descricao": "Baby look feminina do Inter de Miami, com modelagem ajustada que valoriza o corpo. Feita com tecido leve e confortável, ideal para o dia a dia ou para torcer com estilo e personalidade.",
+    "preco": 32.99,
+    "keywords": ["", "", ""]
+  }
+]
